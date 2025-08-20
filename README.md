@@ -1,2 +1,3 @@
 # training-sectionB
-Shivangi Kumari shivangilkr2005@gmail.com 8102025850
+
+Abhishek Shekhar 2301292144 shekharabhishek08@gmail.com
